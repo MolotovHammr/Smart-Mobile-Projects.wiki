@@ -14,7 +14,7 @@ During this semester we will be graded on the learning outcomes defined for this
 
 For the iOS project my partner and I developed an application for the ISSD service that the Fontys university provides for its students. 
 
-* [Problem definition / Concepting - iOS](MolotovHammr/Smart-Mobile-Projects/wiki/Problem-definition-&-Concepting-iOS)
+* [Problem definition / Concepting - iOS](/MolotovHammr/Smart-Mobile-Projects/wiki/Problem-definition-&-Concepting-iOS)
 * [Mobile User Experience / Interaction Design - iOS](/I445437/smartmobileportfolio/-/wikis/Mobile-User-Experience-&-Interaction-Design-iOS)
 * [Mobile Software - iOS](/I445437/smartmobileportfolio/-/wikis/Mobile-Software-iOS)
 * [Mobile Hardware - iOS](/I445437/smartmobileportfolio/-/wikis/Mobile-Hardware-iOS)
